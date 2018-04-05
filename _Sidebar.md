@@ -5,7 +5,6 @@
 * [Basic Usage](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/wiki/Basic-Usage)
 * [Returned Values](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/wiki/Returned-Values)
 * [Filters Usage](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/wiki/Filters)
-* [Custom Paths](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/wiki/Custom-Path)
 
 **Endpoints**
 * [Company Data](https://github.com/Thomas-Smyth/SpaceX-API-Wrapper/wiki/Company-Info)
